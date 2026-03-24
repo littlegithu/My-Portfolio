@@ -1,0 +1,272 @@
+
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #333;
+}
+
+.top-bar {
+    background-color: #3939b0; 
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.main-header {
+    background-color: #1a1a1b;
+    color: white;
+    padding: 20px 0;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-area h1 {
+    margin: 0;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #bbb;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-book {
+    color: #ff9d00 !important; 
+}
+
+.hero-section {
+    background-image: url('Assets/upscalemedia-transformed (2).png');
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    position: relative;
+    background-attachment: fixed; 
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.4); 
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 800px;
+}
+
+.hero-content h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.rockstar-section {
+    max-width: 1200px;
+    margin: 60px auto; 
+    padding: 0 20px;
+}
+
+.rockstar-container {
+    display: flex; 
+    align-items: center; 
+    gap: 50px;
+}
+
+.rockstar-image {
+    flex: 1; 
+}
+
+.rockstar-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.rockstar-text {
+    flex: 1.2; 
+    line-height: 1.8;
+}
+
+.truth-section {
+    background-color: #0a1128; 
+    color: #ffffff;
+    padding-top: 80px; 
+    padding-bottom: 0;   
+    overflow: hidden;
+}
+
+.truth-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-end; 
+    gap: 40px;
+    padding: 0 40px;
+}
+
+.truth-text {
+    flex: 1.5;
+    padding-bottom: 80px; 
+}
+
+.truth-text h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-transform: none; 
+}
+
+.truth-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #cccccc;
+}
+
+.truth-image {
+    flex: 1;
+}
+
+.truth-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: -5px; 
+}
+
+
+
+.skills-section {
+    background-color: #f3f0ff; 
+    padding: 80px 0;
+    text-align: center;
+}
+
+.tech-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+}
+
+.tech-icons img {
+    height: 80px; 
+    width: auto;
+    transition: transform 0.3s ease; 
+} /* Added missing brace */
+
+.tech-icons img:hover {
+    transform: scale(1.1);
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    
+    }
+}
+
+.hero-content h2, .section-title, .truth-text h2 {
+    animation: textReveal 1s ease forwards;
+    opacity: 0; 
+} /* Added missing brace */
+
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 20px;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.bio-container {
+    display: flex;
+    gap: 50px; 
+    align-items: center;
+} /* Added missing brace */
+
+.bio-image img {
+    width: 100%;
+    border-radius: 4px; 
+} /* Added missing brace */
+
+.bio-content p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #444;
+}
+
+@media (max-width: 768px) {
+    .bio-container {
+        flex-direction: column;
+    }
+}
+
+.btn-read-more {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background-color: #ff9d00; 
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: background 0.3s ease;
+}
+
+.btn-read-more:hover {
+   background-color: #e68a00;
+}
